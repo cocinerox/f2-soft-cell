@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Az f2 lágy cella</title>
+<meta name="claude:search" content="Magyar nyelvű, interaktív bemutató az f2 lágy celláról, a csonkított oktaéder sarok nélküli, térkitöltő változatáról. Forgatható 3D-modell, csúszka az élek hajlításához, széthúzható szomszédok, vízszintes metszet a kitöltött téren át, érdekességek és méretek. Korallszín, bordó és elefántcsont.">
+<style>
+@font-face{font-family:Adventor;font-weight:700;src:url(data:font/woff;base64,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) format("woff")}
+:root{color-scheme:light dark;
+--coral:light-dark(#f5a38f,#5a1a2c);--ink:light-dark(#3a0a1d,#ffeee2);
+--wine:light-dark(#5d1029,#2b0815);--onwine:#fff1e6;
+--paper:light-dark(#fffaf5,#1c0810);--rule:light-dark(#3a0a1d33,#ffeee233);
+--ivory:light-dark(#fff3e6,#f7e3d4);--star:light-dark(#8a1538,#a81c45);--line:#3a0a1d;
+--sun:#ffd145;--shell:light-dark(#f08a74,#e97f69);--ground:light-dark(#e58b77,#451020)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 Lato,"Segoe UI",system-ui,-apple-system,"Noto Sans",sans-serif;overflow-x:clip}
+h1,h2,b.n{font-family:Adventor,"Century Gothic",Futura,"URW Gothic",sans-serif;font-weight:700;letter-spacing:-.02em;line-height:1.06;text-wrap:balance}
+h1{font-size:clamp(38px,5.2vw,64px);margin:0 0 18px}
+h2{font-size:clamp(29px,3.5vw,44px);margin:0 0 16px}
+p{margin:0 0 14px;max-width:62ch}p:last-child{margin-bottom:0}
+a{color:inherit;text-underline-offset:3px}
+.band{padding-block:clamp(40px,5.5vw,84px);padding-inline:max(5vw,18px)}
+.in{max-width:1240px;margin:auto}
+.two{display:grid;gap:clamp(24px,4vw,64px);align-items:center}
+.coral{background:var(--coral)}.wine{background:var(--wine);color:var(--onwine)}
+canvas{display:block;width:100%}
+.v{touch-action:pan-y;cursor:grab;border-radius:12px}.v:active{cursor:grabbing}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.hero{padding-top:clamp(28px,3.5vw,52px)}
+.stage{position:relative}.stage canvas{position:relative;height:clamp(320px,43vw,580px)}
+.stage::before{content:"";position:absolute;left:24%;right:24%;bottom:1.5%;height:9%;border-radius:50%;background:var(--ground)}
+.hint{font-size:15px;margin-top:14px}
+label,.lab{display:flex;justify-content:space-between;gap:12px;font-weight:700}
+output{font-variant-numeric:tabular-nums;white-space:nowrap}
+.ends{display:flex;justify-content:space-between;gap:12px;font-size:15px}
+.ctl{margin-top:26px;max-width:560px}
+input[type=range]{appearance:none;-webkit-appearance:none;width:100%;height:44px;margin:0;background:none;color:inherit;cursor:pointer}
+input::-webkit-slider-runnable-track{height:6px;border-radius:3px;background:currentColor}
+input::-moz-range-track{height:6px;border-radius:3px;background:currentColor}
+input::-webkit-slider-thumb{-webkit-appearance:none;width:30px;height:30px;margin-top:-12px;border-radius:50%;border:5px solid currentColor;background:var(--sun)}
+input::-moz-range-thumb{width:20px;height:20px;border-radius:50%;border:5px solid currentColor;background:var(--sun)}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px clamp(16px,3vw,40px);margin:clamp(28px,4vw,52px) 0 0;padding:0;list-style:none}
+.facts li{border-top:3px solid currentColor;padding-top:10px;line-height:1.35}
+b.n{display:block;font-size:clamp(40px,4.6vw,60px);margin-bottom:4px}
+figure{margin:0}figcaption{margin-top:12px;max-width:44ch}
+.figs{display:grid;gap:28px;margin-top:clamp(24px,3.5vw,48px)}
+.figs svg{display:block;width:100%;height:auto;overflow:hidden}
+#nb{height:clamp(340px,46vw,600px)}
+.seg{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+button{font:inherit;font-weight:700;min-height:44px;padding:8px 16px;border-radius:22px;border:2px solid currentColor;background:none;color:inherit;cursor:pointer;display:flex;align-items:center;gap:9px}
+button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+button i{width:15px;height:15px;border-radius:50%;border:1.5px solid currentColor}
+#cut{height:clamp(300px,40vw,520px);border-radius:12px}
+.mix{display:flex;height:46px;border-radius:8px;overflow:hidden;color:#3a0a1d;font-weight:700;font-variant-numeric:tabular-nums}
+.mix span{display:flex;align-items:center;padding-inline:10px;white-space:nowrap;overflow:hidden}
+.bars{display:grid;gap:14px;margin-top:26px}
+.bars div{background:var(--ivory);color:#3a0a1d;padding:14px 16px;border-radius:0 8px 8px 0;display:flex;justify-content:space-between;gap:10px;font-weight:700}
+.bars .me{background:var(--sun)}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th,td{text-align:right;padding:10px 0 10px 12px;border-bottom:1px solid var(--rule);vertical-align:top}
+th,td{white-space:nowrap}th:first-child,td:first-child{text-align:left;padding-left:0;white-space:normal}
+.top{align-items:start}
+.sun{background:light-dark(#ffd145,#5a1a2c)}
+h3{font-family:Adventor,"Century Gothic",Futura,"URW Gothic",sans-serif;font-weight:700;font-size:21px;line-height:1.2;letter-spacing:-.01em;margin:0 0 8px;text-wrap:balance}
+.lead h3{font-size:clamp(24px,2.6vw,32px)}.lead p{font-size:clamp(17px,1.5vw,20px)}
+.coin{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:24px;align-items:center}.coin svg{display:block;width:100%}
+.bits{display:grid;gap:30px clamp(20px,3vw,44px);margin-top:clamp(32px,4vw,56px)}.bits div{border-top:3px solid;padding-top:12px}
+@media(min-width:620px){.bits{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(min-width:1000px){.bits{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.nw{white-space:nowrap}.err{padding:24px;border:2px solid;border-radius:12px}
+@media(min-width:680px){.facts{grid-template-columns:repeat(4,minmax(0,1fr))}.figs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:860px){.two{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}.two.rev{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}.two.rev>:first-child{order:2}.two.even{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+</head>
+<body>
+
+<header class="band coral hero"><div class="in">
+<div class="two">
+  <div>
+    <h1>Az f2 lágy cella</h1>
+    <p>Tizennégy lapja van, de egyetlen hegyes sarka sincs, és egyforma példányai hézag nélkül kitöltik a teret.</p>
+    <p>A csonkított oktaéderből származik. Hajlítsd vissza az éleit a csúszkával: a két alak között minden köztes állapot is térkitöltő, de a sarkok csak az f2-nél tűnnek el.</p>
+    <div class="ctl">
+      <label for="bend">Az élek hajlítása <output id="bendo" for="bend">90°-os ívek</output></label>
+      <input id="bend" type="range" min="0" max="100" value="100">
+      <div class="ends"><span>csonkított oktaéder</span><span>f2</span></div>
+    </div>
+  </div>
+  <div>
+    <div class="stage"><canvas id="hero" class="v" tabindex="0" role="img" aria-label="Az f2 cella forgatható 3D-modellje: hat bordó, lapos csillag és nyolc világos, ívelt hatszög. A nyílbillentyűkkel is forgatható."></canvas></div>
+    <p class="hint">Húzással vagy a nyílbillentyűkkel forgatható. Ha meglököd, magától pörög tovább, egy kattintás megállítja.</p>
+  </div>
+</div>
+<ul class="facts">
+  <li><b class="n">6</b>lapos, négyágú csillag a négyzetek helyén</li>
+  <li><b class="n">8</b>ívelt hatszög, szappanhártya alakú</li>
+  <li><b class="n">36</b>él, mind egyforma negyedkör</li>
+  <li><b class="n">24</b>csúcs, és egyik sem hegyes</li>
+</ul>
+</div></header>
+
+<section class="band wine"><div class="in">
+<h2>Négy él, egy közös egyenes</h2>
+<p>A kitöltött térben minden csúcsban négy él találkozik: három a cella saját éle, a negyedik a szomszédoké. A cella lágysága azon múlik, hogy ezek milyen irányba indulnak.</p>
+<div class="figs">
+  <figure><svg id="f0" role="img" aria-label="A csonkított oktaéder egy csúcsa: négy egyenes él négy különböző irányba indul"></svg>
+  <figcaption><strong>Csonkított oktaéder.</strong> A négy él négy irányba indul, 90 és 120 fokos szögben. A cellának itt sarka van.</figcaption></figure>
+  <figure><svg id="f1" role="img" aria-label="Az f2 egy csúcsa: mind a négy ívelt él ugyanahhoz az egyeneshez simul"></svg>
+  <figcaption><strong>f2.</strong> Mind a négy él ugyanahhoz az egyeneshez simul: kettő az egyik irányba indul, kettő a másikba. A cella saját élei törés nélkül futnak át a csúcson, ezért nincs sarok.</figcaption></figure>
+</div>
+</div></section>
+
+<section class="band"><div class="in two rev">
+  <div>
+    <h2>Tizennégy szomszéd</h2>
+    <p>Minden lap túloldalán egy másik f2 van. Nyolc szomszéd az ívelt hatszögeknél illeszkedik, hat pedig a lapos csillagoknál.</p>
+    <p>A cellák mind egyformán állnak, nem kell őket elforgatni. Négyzetes rétegeket alkotnak, és minden réteg az alatta lévő négy-négy cella közti mélyedésekbe ül. A középpontok így tércentrált kockarácsot adnak.</p>
+    <div class="seg" id="seg">
+      <button type="button" data-k="3" aria-pressed="true">mind a 14</button>
+      <button type="button" data-k="1" aria-pressed="false"><i style="background:var(--sun)"></i>6 a csillagoknál</button>
+      <button type="button" data-k="2" aria-pressed="false"><i style="background:var(--shell)"></i>8 a hatszögeknél</button>
+    </div>
+    <div class="ctl">
+      <label for="pull">Széthúzás <output id="pullo" for="pull"></output></label>
+      <input id="pull" type="range" min="0" max="100" value="80">
+      <div class="ends"><span>összeillesztve</span><span>szétszedve</span></div>
+    </div>
+    <div class="ctl">
+      <label for="nbend">Az élek hajlítása <output id="nbendo" for="nbend">90°-os ívek</output></label>
+      <input id="nbend" type="range" min="0" max="100" value="100">
+      <div class="ends"><span>csonkított oktaéder</span><span>f2</span></div>
+    </div>
+  </div>
+  <canvas id="nb" class="v" tabindex="0" role="img" aria-label="Egy f2 cella a szomszédaival, széthúzható és forgatható 3D-modell"></canvas>
+</div></section>
+
+<section class="band coral"><div class="in two">
+  <div>
+    <h2>Metszetben sincs hézag</h2>
+    <p>Ez a kitöltött tér vízszintes metszete. Ahogy a sík felfelé halad, az egyik réteg cellái csillaggá fogynak, a következő réteg cellái pedig csillagból nőnek ki. A két réteg együtt minden magasságban lefedi a teljes síkot.</p>
+    <div class="ctl">
+      <label for="h">A sík magassága <output id="ho" for="h"></output></label>
+      <input id="h" type="range" min="0" max="200" value="62">
+      <div class="ends"><span>az alsó cellák közepe</span><span>a felsőké</span></div>
+    </div>
+    <div class="ctl"><div class="lab"><span>Lefedett terület</span><output id="sum"></output></div>
+    <div class="mix" style="margin-top:10px"><span id="ma" style="background:var(--ivory)"></span><span id="mb" style="background:var(--sun);justify-content:flex-end"></span></div></div>
+  </div>
+  <canvas id="cut" role="img" aria-label="A térkitöltés vízszintes metszete két réteg celláival"></canvas>
+</div></section>
+
+<section class="band wine"><div class="in two even">
+  <div>
+    <h2>A lágyság ára: <span class="nw">6%-kal</span> több felület</h2>
+    <p>Azonos térfogatnál az f2 felülete <span class="nw">6,3%-kal</span> nagyobb, mint a csonkított oktaéderé, és <span class="nw">16,8%-kal</span> nagyobb, mint a gömbé. A gömb viszont egymagában nem tudja kitölteni a teret.</p>
+  </div>
+  <div class="bars" role="img" aria-label="Felület 500 köbcentiméteres térfogatnál: gömb 305, csonkított oktaéder 335, f2 356 négyzetcentiméter">
+    <div style="width:85.6%"><span>gömb</span><span>305 cm²</span></div>
+    <div style="width:94.1%"><span>csonkított oktaéder</span><span>335 cm²</span></div>
+    <div class="me" style="width:100%"><span>f2</span><span>356 cm²</span></div>
+    <p style="font-size:15px">Mindhárom test térfogata 500 cm³, ekkora egy 10 cm széles f2.</p>
+  </div>
+</div></section>
+
+<section class="band sun"><div class="in">
+<h2>Érdekességek</h2>
+<div class="two even top">
+  <div class="lead">
+    <h3>Az f2 járt az űrben</h3>
+    <p>2025-ben Peggy Whitson és Kapu Tibor a Nemzetközi Űrállomáson vízzel töltötte meg egy f2 élvázát. Súlytalanságban a víz felülete magától kifeszült az élek közé: lapos és nyeregszerű lapok lettek belőle, olyanok, amilyeneket ezen az oldalon a böngésző számol ki. Takuya Onishi, az állomás parancsnoka a tudomány művészetének nevezte a kísérletet (<a href="https://www.maths.ox.ac.uk/node/74308">Oxfordi Egyetem</a>).</p>
+    <p>Videó a történetről, angolul, <span class="nw">52 másodpercben:</span> <a href="https://www.youtube.com/watch?v=EyMbqPUKl80">A soft cell in space</a> (Oxford Mathematics, YouTube).</p>
+  </div>
+  <div class="coin">
+    <svg viewBox="-2.06 -2.06 4.12 4.12" role="img" aria-label="Négy egymást érintő kör, köztük négyágú csillag alakú rés">
+      <g fill="var(--ivory)" stroke="var(--line)" stroke-width=".035"><circle cx="-1" cy="-1" r="1"/><circle cx="1" cy="-1" r="1"/><circle cx="-1" cy="1" r="1"/><circle cx="1" cy="1" r="1"/></g>
+      <g fill="none" stroke="var(--line)" stroke-width=".02" opacity=".45"><circle cx="-1" cy="-1" r=".86"/><circle cx="1" cy="-1" r=".86"/><circle cx="-1" cy="1" r=".86"/><circle cx="1" cy="1" r=".86"/></g>
+      <path d="M0-1A1 1 0 0 0 1 0A1 1 0 0 0 0 1A1 1 0 0 0-1 0A1 1 0 0 0 0-1Z" fill="var(--star)" stroke="var(--line)" stroke-width=".035"/>
+    </svg>
+    <div>
+      <h3>Négy érme kiadja a csillagot</h3>
+      <p>Tegyél le négy egyforma érmét négyzetben, hogy összeérjenek. A köztük maradó rés pontosan az f2 csillaglapja. A hozzá tartozó cella kétszer olyan széles, mint egy érme.</p>
+    </div>
+  </div>
+</div>
+<div class="bits">
+  <div><h3>Kilenc kör drótból</h3>
+  <p>A 36 negyedkör összesen kilenc teljes kört ad ki. Egy 10 cm széles f2 élvázához 141 cm drót kell.</p></div>
+  <div><h3>Kelvin az ellenkező irányba hajlított</h3>
+  <p>Lord Kelvin 1887-ben azt kereste, hogyan osztható fel a tér egyforma térfogatú cellákra a lehető legkisebb felülettel. Ő is a csonkított oktaéderből indult ki, de az élei az f2-höz képest az ellenkező irányba hajlanak, kb. <span class="nw">19,5°-os</span> ívben. Ezzel kb. 0,15% felületet takarított meg.</p></div>
+  <div><h3>Kelvin rekordja 106 évig állt</h3>
+  <p>1993-ban Denis Weaire és Robert Phelan még 0,3%-kal kisebb felületű felosztást talált, kétféle cellából. Ez ihlette a 2008-as pekingi olimpia uszodáját, a Water Cube-ot. Hogy ennél nincs jobb, azt még senki sem bizonyította (<a href="https://en.wikipedia.org/wiki/Weaire%E2%80%93Phelan_structure">Wikipédia</a>).</p></div>
+  <div><h3>Síkban két sarok kell, térben egy sem</h3>
+  <p>Ha a síkot töltjük ki lágy cellákkal, mindegyiknek marad két hegyes sarka. Térben viszont az összes sarok eltüntethető. Ilyenek a nautilus csigaházának egyes kamrái is: a metszetükön két sarok látszik, a térbeli kamrán egy sem (<a href="https://arxiv.org/abs/2402.04190">arXiv</a>).</p></div>
+  <div><h3>A vas is így rendeződik</h3>
+  <p>Szobahőmérsékleten a vas atomjai ugyanolyan tércentrált kockarácsban ülnek, mint az f2 cellák középpontjai. Egy vasatom köré rajzolt f2 0,29 nanométer széles lenne.</p></div>
+  <div><h3>Négyen vannak testvérek</h3>
+  <p>A csonkított oktaédernek pontosan négy olyan lágy változata van, amely legalább tetraéderes szimmetriájú, és van lapos lapja: az f2, a g2, a h2 és az i2. A g2 és az i2 Hermann Schwarz 19. századi minimálfelületeivel rokon (<a href="https://arxiv.org/abs/2412.04491">arXiv</a>).</p></div>
+</div>
+</div></section>
+
+<section class="band"><div class="in">
+<div class="two even top">
+<div>
+  <h2>Méretek</h2>
+  <table>
+    <thead><tr><th scope="col">Szélesség, csillagtól csillagig</th><th scope="col">10 cm</th></tr></thead>
+    <tbody>
+    <tr><td>Térfogat (szélesség³ / 2)</td><td>500 cm³</td></tr>
+    <tr><td>Felület</td><td>356 cm²</td></tr>
+    <tr><td>Csillag, csúcstól csúcsig (szélesség / 2)</td><td>5 cm</td></tr>
+    <tr><td>Egy él hossza</td><td>3,93 cm</td></tr>
+    <tr><td>Egy él sugara (szélesség / 4)</td><td>2,5 cm</td></tr>
+    </tbody>
+  </table>
+</div>
+<div>
+  <h2>Források</h2>
+  <p>Az f2 jelölés innen való: Domokos G., A. Goriely, G. Horváth Á., Regős K.: „Soft cells, Kelvin’s foam and the minimal surfaces of Schwarz”, <i>Proc. R. Soc. A</i> 482, 20250322 (<a href="https://doi.org/10.1098/rspa.2025.0322">doi</a>, <a href="https://arxiv.org/abs/2412.04491">arXiv</a>). A lágy cellák fogalmát ugyanezek a szerzők vezették be: „Soft cells and the geometry of seashells”, <i>PNAS Nexus</i> 3(9), pgae311, 2024 (<a href="https://arxiv.org/abs/2402.04190">arXiv</a>).</p>
+  <p>A cikk az élek irányát írja elő a csúcsokban. A körív alakú élek és a szappanhártyaként kifeszített lapok a cikk ábráit követik. Ezt az alakot a böngésződ számolja ki, amikor megnyitod az oldalt.</p>
+</div>
+</div>
+</div></section>
+
+<script>
+{
+const $=id=>document.getElementById(id), N=16, Q=Math.SQRT1_2;
+const hu=(x,d)=>x.toLocaleString('hu-HU',{minimumFractionDigits:d,maximumFractionDigits:d});
+const add=(a,b,k=1)=>[a[0]+k*b[0],a[1]+k*b[1],a[2]+k*b[2]];
+const cross=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]];
+const dot=(a,b)=>a[0]*b[0]+a[1]*b[1]+a[2]*b[2];
+const unit=a=>{const l=Math.hypot(...a)||1;return a.map(x=>x/l)};
+
+// ---- geometry; the cell is 4 units wide, truncated octahedron nodes = permutations of (0,±1,±2)
+// circular arc u→v bulging towards unit vector m; s=0 straight, s=1 quarter circle
+function arc(u,v,m,s,n){
+  const c=add(v,u,-1), L=Math.hypot(...c), t=unit(c), mid=add(u,c,.5), al=s*Math.PI/4, out=[];
+  for(let i=0;i<=n;i++){
+    const q=2*i/n-1;
+    if(al<1e-6){out.push(add(u,c,i/n));continue}
+    const R=L/2/Math.sin(al), f=q*al;
+    out.push(add(add(mid,t,R*Math.sin(f)),m,R*(Math.cos(f)-Math.cos(al))));
+  }
+  return out;
+}
+// a k-gon triangulated ring by ring (same layout as soft_cell.py)
+function sector(k,n){
+  const ring=[0],pos=[0],start=[0],T=[];
+  for(let r=1;r<=n;r++){start.push(ring.length);for(let i=0;i<k*r;i++){ring.push(r);pos.push(i)}}
+  const id=(r,i)=>r?start[r]+i%(k*r):0;
+  for(let r=1;r<=n;r++)for(let m=0;m<k;m++){
+    const o=m*r,p=m*(r-1);
+    for(let i=0;i<r;i++)T.push([id(r,o+i),id(r,o+i+1),id(r-1,p+i)]);
+    for(let i=0;i<r-1;i++)T.push([id(r-1,p+i),id(r,o+i+1),id(r-1,p+i+1)]);
+  }
+  return {ring,pos,T};
+}
+function cone(c,B,g,n){
+  return g.ring.map((r,i)=>{
+    if(!r)return c.slice();
+    const q=g.pos[i]*n/r,a=Math.floor(q),f=q-a,M=B.length;
+    const b=add(B[a%M],add(B[(a+1)%M],B[a%M],-1),f);
+    return add(c,add(b,c,-1),r/n);
+  });
+}
+// discrete minimal surface with fixed rim (Pinkall–Polthier); each linear system by conjugate gradients
+function edges(g,m){
+  const E=new Map,ei=[],ej=[],C=[];
+  for(const t of g.T)for(let a=0;a<3;a++){
+    const i=t[a],j=t[(a+1)%3],k=t[(a+2)%3],key=Math.min(i,j)*m+Math.max(i,j);
+    if(!E.has(key)){E.set(key,ei.length);ei.push(i);ej.push(j)}
+    C.push(i,j,k,E.get(key));
+  }
+  return {ei:Int32Array.from(ei),ej:Int32Array.from(ej),C:Int32Array.from(C)};
+}
+function soap(V,g,n){
+  const m=V.length,free=m-6*n,{ei,ej,C}=g.e??=edges(g,m),K=ei.length;
+  const X=[0,1,2].map(c=>Float64Array.from(V,p=>p[c])),[x0,x1,x2]=X;
+  const w=new Float64Array(K),D=new Float64Array(m),r=new Float64Array(m),p=new Float64Array(m),Ap=new Float64Array(m);
+  const mul=(x,y)=>{y.fill(0);for(let e=0;e<K;e++){const i=ei[e],j=ej[e],d=w[e]*(x[i]-x[j]);y[i]+=d;y[j]-=d}};
+  for(let it=0;it<6;it++){
+    w.fill(0);D.fill(0);
+    for(let q=0;q<C.length;q+=4){
+      const i=C[q],j=C[q+1],k=C[q+2],a=x0[i]-x0[k],b=x1[i]-x1[k],c=x2[i]-x2[k],d=x0[j]-x0[k],e=x1[j]-x1[k],f=x2[j]-x2[k];
+      const u=b*f-c*e,v=c*d-a*f,z=a*e-b*d;
+      w[C[q+3]]+=(a*d+b*e+c*f)/Math.sqrt(u*u+v*v+z*z)/2;
+    }
+    for(let e=0;e<K;e++){D[ei[e]]+=w[e];D[ej[e]]+=w[e]}
+    for(const x of X){
+      mul(x,r);let rz=0;
+      for(let i=0;i<m;i++)if(i<free){r[i]=-r[i];p[i]=r[i]/D[i];rz+=r[i]*p[i]}else p[i]=0;
+      for(let q=0;q<400&&rz>1e-18;q++){
+        mul(p,Ap);let pa=0;for(let i=0;i<free;i++)pa+=p[i]*Ap[i];
+        const al=rz/pa;let nz=0;
+        for(let i=0;i<free;i++){x[i]+=al*p[i];r[i]-=al*Ap[i];nz+=r[i]*r[i]/D[i]}
+        const be=nz/rz;rz=nz;for(let i=0;i<free;i++)p[i]=r[i]/D[i]+be*p[i];
+      }
+    }
+  }
+  return V.map((_,i)=>[x0[i],x1[i],x2[i]]);
+}
+const HEX=[[0,1,2],[1,0,2],[2,0,1],[2,1,0],[1,2,0],[0,2,1]], SQ=[[0,1,2],[-1,0,2],[0,-1,2],[1,0,2]];
+const rim=(P,bulge,s,n)=>P.flatMap((u,i)=>{const v=P[(i+1)%P.length];return arc(u,v,bulge(u,v,i),s,n).slice(0,-1)});
+const toStar=(u,v,ax)=>{const m=[0,1,2].map(k=>k===ax?0:-(u[k]+v[k]));return unit(m)};
+const hexBulge=(u,v,i)=>i%2?unit(add(u,v)):toStar(u,v,[2,,0,,1][i]);
+const gH={},gS={};
+// whole cell: one soap-film hexagon mirrored to the 8 octants, one flat star turned to the 6 sides
+function cell(s,n=N){
+  const h=gH[n]??=sector(6,n),q=gS[n]??=sector(4,n);
+  const H=soap(cone([1,1,1],rim(HEX,hexBulge,s,n),h,n),h,n), S=cone([0,0,2],rim(SQ,(u,v)=>toStar(u,v,2),s,n),q,n);
+  const nr=H.map(()=>[0,0,0]);
+  for(const [a,b,c] of h.T){const f=cross(add(H[b],H[a],-1),add(H[c],H[a],-1));for(const i of [a,b,c])nr[i]=add(nr[i],f)}
+  const vs=[],ix=[];
+  const put=(V,nm,g,map,flip,kind)=>{
+    const o=vs.length/8;
+    V.forEach((p,i)=>vs.push(...map(p),...unit(map(nm(i))),1-g.ring[i]/n,kind));
+    for(const [a,b,c] of g.T)flip?ix.push(o+a,o+c,o+b):ix.push(o+a,o+b,o+c);
+  };
+  for(const x of [1,-1])for(const y of [1,-1])for(const z of [1,-1])
+    put(H,i=>nr[i],h,p=>[x*p[0],y*p[1],z*p[2]],x*y*z<0,1);
+  for(let ax=0;ax<3;ax++)for(const z of [1,-1])
+    put(S,()=>[0,0,1],q,p=>{const r=[0,0,0];r[ax]=z*p[2];r[(ax+1)%3]=p[0];r[(ax+2)%3]=p[1];return r},z<0,0);
+  return {v:new Float32Array(vs),i:new Uint32Array(ix),d:vs};
+}
+// horizontal section at height h: outline sorted by angle, plus its area from the oriented segments
+function section(M,h){
+  const P=[];let A=0;const d=M.d;
+  for(let t=0;t<M.i.length;t+=3){
+    const c=[0,1,2].map(k=>{const o=M.i[t+k]*8;return [d[o],d[o+1],d[o+2]-h]});
+    let a=null,b=null;
+    for(let k=0;k<3;k++){
+      const p=c[k],q=c[(k+1)%3];
+      if((p[2]<0)===(q[2]<0))continue;
+      const f=p[2]/(p[2]-q[2]),x=[p[0]+f*(q[0]-p[0]),p[1]+f*(q[1]-p[1])];
+      if(p[2]<0)a=x;else b=x;
+    }
+    if(a){A+=(b[0]*a[1]-b[1]*a[0])/2;P.push(a)}
+  }
+  P.sort((p,q)=>Math.atan2(p[1],p[0])-Math.atan2(q[1],q[0]));
+  return {P,A:Math.abs(A)};
+}
+
+// ---- colours from the stylesheet (light-dark resolved through a probe)
+const probe=document.body.appendChild(document.createElement('i'));probe.hidden=true;
+const css=n=>{probe.style.color=`var(--${n})`;return getComputedStyle(probe).color};
+const rgb=n=>css(n).match(/[\d.]+/g).slice(0,3).map(x=>x/255);
+const still=matchMedia('(prefers-reduced-motion: reduce)');
+const redraw=[];
+
+// ---- small WebGL2 viewer
+const VS=`#version 300 es
+in vec3 p,n;in vec2 e;uniform mat3 R;uniform vec3 o;uniform vec4 c;out vec3 N;out vec2 E;
+void main(){vec3 q=R*(p+o);N=R*n;E=e;float w=c.z-q.z,a=c.z-c.w,b=c.z+c.w;gl_Position=vec4(q.x*c.x,q.y*c.y,(b+a)/(b-a)*w-2.*a*b/(b-a),w);}`;
+const FS=`#version 300 es
+precision highp float;in vec3 N;in vec2 E;uniform vec3 star,hex,line;uniform float lw;out vec4 f;
+void main(){vec3 n=normalize(N),l=normalize(vec3(-.5,.72,.5));vec3 b=E.y>.5?hex:star;
+float k=smoothstep(.12,.95,dot(n,l)*.5+.5);
+vec3 c=mix(b*vec3(.62,.42,.46),b,k);
+c+=.10*pow(max(dot(n,normalize(vec3(.8,-.25,.5))),0.),2.)*vec3(1.,.62,.5);
+c+=.22*pow(max(dot(n,normalize(l+vec3(0,0,1))),0.),46.);
+float d=E.x/max(length(vec2(dFdx(E.x),dFdy(E.x))),1e-6);
+f=vec4(mix(line,c,smoothstep(lw-.7,lw+.7,d)),1.);}`;
+function viewer(cv,az,el,scene){
+  const gl=cv.getContext('webgl2',{antialias:true,alpha:true});
+  if(!gl){const p=document.createElement('p');p.className='err';p.textContent='A 3D-modellhez WebGL 2 kell, de ez a böngésző nem adja. Az oldal többi része enélkül is működik.';cv.replaceWith(p);return null}
+  const pr=gl.createProgram();
+  for(const [t,s] of [[gl.VERTEX_SHADER,VS],[gl.FRAGMENT_SHADER,FS]]){const o=gl.createShader(t);gl.shaderSource(o,s);gl.compileShader(o);if(!gl.getShaderParameter(o,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(o));gl.attachShader(pr,o)}
+  gl.linkProgram(pr);gl.useProgram(pr);
+  const U=n=>gl.getUniformLocation(pr,n),u={};for(const n of ['R','o','c','star','hex','line','lw'])u[n]=U(n);
+  const vb=gl.createBuffer(),ib=gl.createBuffer();
+  gl.bindBuffer(gl.ARRAY_BUFFER,vb);gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,ib);
+  [['p',3,0],['n',3,12],['e',2,24]].forEach(([n,k,o])=>{const l=gl.getAttribLocation(pr,n);gl.enableVertexAttribArray(l);gl.vertexAttribPointer(l,k,gl.FLOAT,false,32,o)});
+  gl.enable(gl.DEPTH_TEST);gl.enable(gl.CULL_FACE);
+  // rows of R: screen right, screen up, towards the viewer
+  const d=[Math.cos(el)*Math.cos(az),Math.cos(el)*Math.sin(az),Math.sin(el)],r=[-Math.sin(az),Math.cos(az),0];
+  let R=[r,cross(d,r),d],count=0,queued=false;
+  const api={get R(){return R},spin:false,vel:null,stop(){api.spin=false;api.vel=null},mesh(m){gl.bufferData(gl.ARRAY_BUFFER,m.v,gl.DYNAMIC_DRAW);gl.bufferData(gl.ELEMENT_ARRAY_BUFFER,m.i,gl.DYNAMIC_DRAW);count=m.i.length;api.draw()},
+    draw(){if(!queued){queued=true;requestAnimationFrame(paint)}},
+    turn(x,y){const cx=Math.cos(x),sx=Math.sin(x),cy=Math.cos(y),sy=Math.sin(y);let [a,b,c]=R;
+      [a,c]=[a.map((v,i)=>cx*v+sx*c[i]),c.map((v,i)=>cx*v-sx*a[i])];
+      [b,c]=[b.map((v,i)=>cy*v-sy*c[i]),c.map((v,i)=>cy*v+sy*b[i])];
+      c=unit(c);a=unit(cross(b,c));R=[a,cross(c,a),c];api.draw()}};   // kept orthonormal: it may spin for hours
+  let last=0,seen=true;
+  function paint(t){
+    queued=false;
+    const dpr=2,W=Math.round(cv.clientWidth*dpr),H=Math.round(cv.clientHeight*dpr);
+    if(!W||!H)return;
+    if(cv.width!==W||cv.height!==H){cv.width=W;cv.height=H}
+    const dt=last?Math.min(t-last,50):0;
+    if(api.vel&&seen)api.turn(api.vel[0]*dt,api.vel[1]*dt);
+    if(api.spin&&seen){const k=dt*.00022,c=Math.cos(k),s=Math.sin(k);R=R.map(v=>[c*v[0]+s*v[1],c*v[1]-s*v[0],v[2]])}
+    last=t;
+    const {fit,cells}=scene(),D=6*fit,f=D/fit*.985*Math.min(1,W/H);
+    gl.viewport(0,0,W,H);gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);
+    gl.uniformMatrix3fv(u.R,false,[0,1,2].flatMap(i=>R.map(v=>v[i])));
+    gl.uniform4f(u.c,f*H/W,f,D,fit*1.5);gl.uniform1f(u.lw,1.15*dpr);
+    gl.uniform3fv(u.line,rgb('line'));gl.uniform3fv(u.star,rgb('star'));
+    for(const [o,h] of cells){gl.uniform3fv(u.o,o);gl.uniform3fv(u.hex,rgb(h));gl.drawElements(gl.TRIANGLES,count,gl.UNSIGNED_INT,0)}
+    if(api.spin&&seen)api.draw();
+  }
+  // drag to turn; let go while moving and it keeps spinning, slower than the hand but without ever stopping
+  let drag=null;
+  cv.addEventListener('pointerdown',e=>{api.stop();drag=[[e.timeStamp,e.clientX,e.clientY]];cv.setPointerCapture(e.pointerId)});
+  cv.addEventListener('pointermove',e=>{
+    if(!drag)return;
+    const l=drag.at(-1);api.turn((e.clientX-l[1])*.009,(e.clientY-l[2])*.009);
+    l[0]=Math.max(l[0],e.timeStamp-40);                 // a pause before the flick doesn't slow it
+    drag.push([e.timeStamp,e.clientX,e.clientY]);
+    while(drag.length>2&&e.timeStamp-drag[1][0]>100)drag.shift();
+  });
+  cv.addEventListener('pointerup',e=>{
+    if(!drag)return;
+    const a=drag[0],b=drag.at(-1),dt=b[0]-a[0];drag=null;
+    if(!(dt>0)||e.timeStamp-b[0]>80)return;             // held still before letting go: stays put
+    const v=[(b[1]-a[1])*.009/dt,(b[2]-a[2])*.009/dt],s=Math.hypot(...v),k=Math.min(.25,.002/s);   // a quarter of the hand's speed, at most 115°/s
+    if(s>1e-4){api.vel=v.map(x=>x*k);last=0;api.draw()}
+  });
+  cv.addEventListener('pointercancel',()=>drag=null);
+  cv.addEventListener('keydown',e=>{const k={ArrowLeft:[-.12,0],ArrowRight:[.12,0],ArrowUp:[0,-.12],ArrowDown:[0,.12]}[e.key];if(k){e.preventDefault();api.stop();api.turn(...k)}});
+  const ro=new ResizeObserver(()=>api.draw());ro.observe(cv);
+  const io=new IntersectionObserver(x=>{seen=x[0].isIntersecting;last=0;if(seen)api.draw()});io.observe(cv);
+  redraw.push(api.draw);
+  return api;
+}
+
+const soft=cell(1);let fine;
+
+// hero: one cell, edges bent by the slider
+const hero=viewer($('hero'),.42,.42,()=>({fit:2.52,cells:[[[0,0,0],'ivory']]}));
+if(hero){hero.spin=!still.matches;hero.mesh(soft)}
+// edge-bending slider: coarser mesh while it moves, full mesh when it stops
+function bender(id,view){
+  const el=$(id);let queued=false;
+  const build=n=>{const s=el.value/100;view?.mesh(s===1?soft:cell(s,n))};
+  el.addEventListener('input',()=>{
+    $(id+'o').textContent=+el.value?`${hu(.9*el.value,0)}°-os ívek`:'egyenes élek';
+    if(!queued){queued=true;requestAnimationFrame(()=>{queued=false;build(10)})}
+  });
+  el.addEventListener('change',()=>requestAnimationFrame(()=>build(N)));
+}
+bender('bend',hero);
+
+// neighbours
+let show=3,pull=.8;
+const near=[];
+for(const a of [0,1,2])for(const s of [4,-4]){const o=[0,0,0];o[a]=s;near.push([o,'sun',1])}
+for(const x of [2,-2])for(const y of [2,-2])for(const z of [2,-2])near.push([[x,y,z],'shell',2]);
+const nb=viewer($('nb'),.3,.3,()=>({fit:(show===2?3.45:4)*(1+pull)+2.15,
+  cells:[[[0,0,0],'ivory'],...near.filter(c=>c[2]&show).map(([o,c])=>[o.map(v=>v*(1+pull)),c])]}));
+if(nb){nb.spin=!still.matches;nb.mesh(soft)}
+bender('nbend',nb);
+const pulled=()=>{pull=$('pull').value/100;$('pullo').textContent=(pull?'+':'')+hu(pull*100,0)+'%';nb?.draw()};
+$('pull').addEventListener('input',pulled);pulled();
+$('seg').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;show=+b.dataset.k;for(const x of $('seg').children)x.setAttribute('aria-pressed',x===b);nb?.draw()});
+
+// section through the filled space
+const cut=$('cut');
+function slice(){
+  fine??=cell(1,24);
+  const h=Math.min(1.998,Math.max(.002,$('h').value/100)),a=section(fine,h),b=section(fine,h-2);
+  $('ho').textContent=hu($('h').value/40,1)+' cm';
+  const pa=a.A/16*100,pb=b.A/16*100;
+  $('ma').style.width=pa+'%';$('mb').style.width=pb+'%';
+  $('ma').textContent=pa>12?hu(pa,1)+'%':'';$('mb').textContent=pb>12?hu(pb,1)+'%':'';
+  $('sum').textContent=hu(pa+pb,1)+'%';
+  const dpr=Math.min(devicePixelRatio||1,2),W=cut.clientWidth*dpr,H=cut.clientHeight*dpr,g=cut.getContext('2d');
+  if(!W)return;
+  cut.width=W;cut.height=H;
+  const k=Math.max(W/15,H/11),ink=css('line');
+  g.lineWidth=1.6*dpr;g.lineJoin='round';g.strokeStyle=ink;g.fillStyle=ink;g.fillRect(0,0,W,H);
+  for(const [s,c,o] of [[a,css('ivory'),0],[b,css('sun'),2]]){
+    g.fillStyle=c;
+    for(let i=-3;i<=3;i++)for(let j=-3;j<=3;j++){
+      g.beginPath();for(const p of s.P)g.lineTo(W/2+(p[0]+4*i+o)*k,H/2-(p[1]+4*j+o)*k);
+      g.closePath();g.fill();g.stroke();
+    }
+  }
+}
+$('h').addEventListener('input',slice);
+const rc=new ResizeObserver(slice);setTimeout(()=>rc.observe(cut),60);redraw.push(slice);
+
+// the four edges at one node, drawn from the same arcs
+function node(id,s){
+  const d=unit([.8,.36,.56]),r=unit(cross([0,0,1],d)),up=cross(d,r),X=p=>[dot(p,r)*100,-dot(p,up)*100];
+  const P=[0,1,2],[cx,cy]=X(P),path=(a)=>'M'+a.map(p=>X(p).map(v=>v.toFixed(1)).join()).join('L');
+  const thin=[],done=new Set;
+  for(const x of [1,-1])for(const y of [1,-1])for(const z of [1,-1])HEX.forEach((u,i)=>{
+    const f=p=>[x*p[0],y*p[1],z*p[2]],v=HEX[(i+1)%6],a=arc(u,v,hexBulge(u,v,i),s,20).map(f),key=a[10].map(q=>q.toFixed(3)+0).join();
+    if(done.has(key)||dot(a[10],d)<.35)return;done.add(key);thin.push(path(a));
+  });
+  const own=[arc(P,[1,0,2],[-Q,-Q,0],s,24),arc(P,[-1,0,2],[Q,-Q,0],s,24),arc(P,[0,2,1],[0,Q,Q],s,24)],other=arc(P,[0,2,3],[0,Q,-Q],s,24);
+  const st=(p,c,w,x='')=>`<path d="${p}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" ${x}/>`;
+  const e=[X(add(P,[0,1,0],-1.55)),X(add(P,[0,1,0],1.95))];
+  const svg=$(id);svg.setAttribute('viewBox',`${cx-190} ${cy-92} 380 216`);
+  svg.innerHTML=thin.map(p=>st(p,'#fff1e6',1.4,'opacity=".4"')).join('')
+    +(s?st(`M${e[0]}L${e[1]}`,'#ffd145',2.5,'stroke-dasharray="1 7"'):'')
+    +st(path(other),'#f5a38f',6)+own.map(a=>st(path(a),'#5d1029',11)+st(path(a),'#fff1e6',6)).join('')
+    +`<circle cx="${cx}" cy="${cy}" r="8" fill="#ffd145"/>`
+    +(s?`<text x="${e[1][0]+4}" y="${e[1][1]+24}" text-anchor="end" fill="#ffd145" font-size="14" font-weight="700">közös egyenes</text>`:'');
+}
+node('f0',0);node('f1',1);
+
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change',()=>redraw.forEach(f=>f()));
+const mo=new MutationObserver(()=>redraw.forEach(f=>f()));mo.observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+window.f2={cell,section,soft,hero,nb}; // for checks from the console
+}
+</script>
+</body>
+</html>
